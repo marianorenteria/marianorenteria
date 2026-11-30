@@ -20,12 +20,12 @@
   padding: 6px 8px;
   border-radius: 999px;
 }
-.lang-switch a:hover { color: var(--ink); background: rgba(42, 28, 20, 0.05); }
+.lang-switch a:hover { color: var(--ink); background: rgba(20, 27, 45, 0.05); }
 .lang-switch a[aria-current="true"] {
   color: var(--ink);
-  background: rgba(42, 28, 20, 0.07);
+  background: rgba(20, 27, 45, 0.07);
 }
-.lang-switch .sep { color: rgba(42, 28, 20, 0.35); }
+.lang-switch .sep { color: rgba(20, 27, 45, 0.35); }
 
 @media (max-width: 800px) {
   .header-end { width: 100%; justify-content: flex-start; }

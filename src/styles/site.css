@@ -49,18 +49,16 @@
 }
 
 :root {
-  --paper: #f6f0e8;
-  --paper-deep: #efe4d4;
-  --card: #fffdf9;
-  --ink: #2a1c14;
-  --muted: #5c4a3e;
-  --line: rgba(42, 28, 20, 0.1);
-  --chile: #b33a1a;
-  --chile-deep: #8e2b12;
-  --terracotta: #c46a3a;
-  --gold: #c4963a;
-  --agave: #2f5d4a;
-  --shadow: 0 10px 30px rgba(42, 28, 20, 0.08);
+  --paper: #f5f3ee;
+  --paper-deep: #e4e9f2;
+  --card: #ffffff;
+  --ink: #141b2d;
+  --muted: #4a5468;
+  --line: rgba(20, 27, 45, 0.12);
+  --accent: #1e3a8a;
+  --accent-deep: #162c6b;
+  --gold: #e0a526;
+  --shadow: 0 10px 30px rgba(20, 27, 45, 0.08);
   --radius: 18px;
 }
 
@@ -76,8 +74,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; display: block; }
-a { color: var(--chile); }
-a:hover { color: var(--chile-deep); }
+a { color: var(--accent); }
+a:hover { color: var(--accent-deep); }
 
 .visually-hidden {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -94,7 +92,7 @@ header {
   top: 0;
   z-index: 20;
   backdrop-filter: blur(16px);
-  background: rgba(246, 240, 232, 0.88);
+  background: rgba(245, 243, 238, 0.9);
   border-bottom: 1px solid var(--line);
 }
 .header-inner {
@@ -138,10 +136,10 @@ nav a {
   padding: 6px 10px;
   border-radius: 999px;
 }
-nav a:hover { color: var(--ink); background: rgba(42, 28, 20, 0.05); }
+nav a:hover { color: var(--ink); background: rgba(20, 27, 45, 0.05); }
 nav a[aria-current="page"] {
   color: var(--ink);
-  background: rgba(42, 28, 20, 0.07);
+  background: rgba(20, 27, 45, 0.07);
 }
 
 .kicker {
@@ -150,7 +148,7 @@ nav a[aria-current="page"] {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--terracotta);
+  color: var(--accent);
   margin-bottom: 8px;
 }
 h1, h2, .h2 {
@@ -184,7 +182,7 @@ h2, .h2 { font-size: clamp(1.65rem, 3vw, 2.15rem); }
   border-radius: 28px;
   object-fit: cover;
   aspect-ratio: 1;
-  box-shadow: 0 0 0 8px var(--paper), 0 0 0 10px var(--terracotta), var(--shadow);
+  box-shadow: 0 0 0 8px var(--paper), 0 0 0 10px var(--accent), var(--shadow);
 }
 .ctas { display: flex; flex-wrap: wrap; gap: 10px; }
 
@@ -201,7 +199,7 @@ h2, .h2 { font-size: clamp(1.65rem, 3vw, 2.15rem); }
   padding: 12px 20px;
   border-radius: 999px;
 }
-.btn:hover { background: var(--chile); color: #fff; }
+.btn:hover { background: var(--accent); color: #fff; }
 .btn.ghost {
   background: transparent;
   color: var(--ink);
@@ -277,7 +275,7 @@ section.band.alt { background: var(--paper-deep); }
 }
 a.card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 16px 36px rgba(42, 28, 20, 0.12);
+  box-shadow: 0 16px 36px rgba(20, 27, 45, 0.12);
   color: inherit;
 }
 .card .thumb {
@@ -328,9 +326,9 @@ a.card:hover {
   margin-top: 4px;
   font-weight: 700;
   font-size: 0.9rem;
-  color: var(--chile);
+  color: var(--accent);
 }
-a.card:hover .cta { color: var(--chile-deep); }
+a.card:hover .cta { color: var(--accent-deep); }
 
 .podcast {
   display: grid;
@@ -346,7 +344,7 @@ a.card:hover .cta { color: var(--chile-deep); }
 .podcast img {
   width: 100%;
   border-radius: 16px;
-  box-shadow: 0 12px 24px rgba(42, 28, 20, 0.16);
+  box-shadow: 0 12px 24px rgba(20, 27, 45, 0.16);
 }
 .podcast p { color: var(--muted); margin: 0 0 20px; }
 .pills { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -362,7 +360,7 @@ a.card:hover .cta { color: var(--chile-deep); }
   padding: 10px 16px;
   border-radius: 999px;
 }
-.pill:hover { background: var(--chile); color: #fff; }
+.pill:hover { background: var(--accent); color: #fff; }
 .pill.ghost {
   background: transparent;
   color: var(--ink);
@@ -393,7 +391,7 @@ a.card:hover .cta { color: var(--chile-deep); }
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.02em;
-  color: var(--terracotta);
+  color: var(--accent);
   margin-bottom: 4px;
 }
 .episode .listen {
@@ -405,8 +403,8 @@ a.card:hover .cta { color: var(--chile-deep); }
 }
 
 .signup {
-  background: linear-gradient(160deg, #3a2218 0%, #5a2c1c 55%, #8e2b12 100%);
-  color: #f6f0e8;
+  background: linear-gradient(160deg, #162c6b 0%, #1a3278 48%, #1e3a8a 100%);
+  color: #f7f8fc;
   border-radius: 24px;
   padding: 36px 40px;
   display: grid;
@@ -419,9 +417,9 @@ a.card:hover .cta { color: var(--chile-deep); }
   font-size: 1.7rem;
   letter-spacing: -0.03em;
   margin: 0 0 8px;
-  color: #f6f0e8;
+  color: #f7f8fc;
 }
-.signup p { margin: 0; color: rgba(246, 240, 232, 0.82); }
+.signup p { margin: 0; color: rgba(247, 248, 252, 0.86); }
 .signup form { display: flex; flex-direction: column; gap: 10px; }
 .row { display: flex; gap: 8px; }
 .signup .row input[type="email"],
@@ -444,12 +442,12 @@ a.card:hover .cta { color: var(--chile-deep); }
   font: inherit;
   font-weight: 800;
   background: var(--gold);
-  color: #2a1c14;
+  color: #141b2d;
   cursor: pointer;
   white-space: nowrap;
 }
 .signup button:hover { filter: brightness(1.08); }
-.form-note { font-size: 0.8rem; color: rgba(246, 240, 232, 0.65); }
+.form-note { font-size: 0.8rem; color: rgba(247, 248, 252, 0.75); }
 .signup.mt { margin-top: 40px; }
 
 .page-hero { padding: 56px 0 20px; }
@@ -545,7 +543,7 @@ footer {
   color: var(--ink);
   border: 1px solid var(--line);
   text-decoration: none;
-  box-shadow: 0 2px 8px rgba(42, 28, 20, 0.05);
+  box-shadow: 0 2px 8px rgba(20, 27, 45, 0.05);
   transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
 }
 .social:hover { transform: translateY(-2px); background: var(--ink); color: var(--paper); }
@@ -624,7 +622,7 @@ footer .brand-name { color: var(--ink); font-family: "Fraunces", Georgia, serif;
 .article blockquote {
   margin: 0 0 1.15rem;
   padding: 0.15rem 0 0.15rem 1rem;
-  border-left: 3px solid var(--terracotta);
+  border-left: 3px solid var(--accent);
   color: var(--muted);
 }
 .article blockquote p:last-child { margin: 0; }
@@ -638,7 +636,7 @@ footer .brand-name { color: var(--ink); font-family: "Fraunces", Georgia, serif;
 .article code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.88em;
-  background: rgba(42, 28, 20, 0.06);
+  background: rgba(20, 27, 45, 0.06);
   padding: 0.1em 0.35em;
   border-radius: 6px;
 }
