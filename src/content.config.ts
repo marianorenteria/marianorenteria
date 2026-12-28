@@ -10,6 +10,8 @@ const blog = defineCollection({
     date: z.coerce.date(),
     minutes: z.number().int().positive(),
     cover: z.string(),
+    /** Optional caption shown under the cover on the article page. */
+    coverCaption: z.string().optional(),
     /** Original URL. Imported DEV posts point canonical here. */
     canonical: z.url().optional(),
     draft: z.boolean().optional(),

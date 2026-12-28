@@ -4,6 +4,7 @@ description: "Reflexionando sobre por qué un hiring manager de Anthropic dejó 
 date: 2026-12-27
 minutes: 4
 cover: "/images/post-hunger-beats-tenure.png"
+coverCaption: "Foto que tomé en una galería durante la Mexico Tech Week, en octubre de 2026."
 lang: es
 translationKey: "hunger-beats-tenure"
 draft: false

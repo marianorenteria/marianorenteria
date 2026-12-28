@@ -66,6 +66,7 @@ const schema = {
       <h1>{post.data.title}</h1>
       <p class="deck">{post.data.description}</p>
       <img class="cover" src={post.data.cover} alt="" />
+      {post.data.coverCaption && <p class="cover-caption">{post.data.coverCaption}</p>}
       <Content />
       {post.data.canonical && (
         <p class="source">
